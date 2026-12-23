@@ -24,13 +24,12 @@ This project focuses on analyzing global population and geographical information
 - countrylanguage
 
 ## Project Tasks
-
-1. Basic SQL Queries
-2. Joins
-3. Subqueries
-4. Advanced SQL Queries
-5. Stored Procedures
-6. Triggers and Audit Tables
+1. [Task 1](./TASK%201.sql)
+2. [Task 2 ](./Task%202.sql)
+3. [Task 3 ](./Task%203.sql)
+4. [Task 4 ](./Task%204.sql)
+5. [Task 5 ](./Task%205.sql)
+6. [Task 6 ](./Task%206.sql)
 
 ## Key Concepts Covered
 - SELECT, WHERE, ORDER BY
